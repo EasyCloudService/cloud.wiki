@@ -7,7 +7,7 @@ To begin, download the latest version of `easycloud-loader.jar` [here](https://g
 
 ## 🐧 Linux (better operating system)
 1. Create a file named `start.sh` with the following content:  
-   `screen -R easycloud java -Xms512M -Xmx512M -jar easycloud-loader.jar`
+   `screen -R easycloud java -Xms1024M -Xmx1024M -jar easycloud-loader.jar`
 2. Make the script executable by running:  
    `chmod 777 start.sh`
 3. Start the service with:  
@@ -16,6 +16,6 @@ To begin, download the latest version of `easycloud-loader.jar` [here](https://g
 
 ## 🪟 Windows
 1. Create a file named `start.bat` with the following content:  
-   `java -Xms512M -Xmx512M -jar easycloud-loader.jar`
+   `java -Xms1024M -Xmx1024M -jar easycloud-loader.jar`
 2. Double-click the file to run it.
 3. That's it — you're up and running! 🥳🔮
